@@ -5,8 +5,8 @@
   "main": "server.js",
   "scripts": {
     "seed": "node scripts/seed.js",
-    "start": "node server.js",
-    "dev": "cross-env NODE_NO_WARNINGS=1 nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && cross-env NODE_NO_WARNINGS=1 nodemon server.js",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
